@@ -43,7 +43,7 @@ Can be run on any NodeJS machine, e.g. on a Raspberry PI, but also locally on an
 A very simple web client is provided and can be used to interact with the devices.
 __The web client has only been tested in Firefox and Chrome__.
 
-The web client is not required and entirely optional. `index.html` can be opened directly. An online version is hosted on GitHub pages: [https://fhnw-iot-4ia.github.io/iot-project-the_last_ones/](https://fhnw-iot-4ia.github.io/iot-project-the_last_ones/).
+The web client is not required and entirely optional. `index.html` can be opened directly. An online version is hosted on GitHub pages: [https://stby4.github.io/arduino-morse-mqtt/](https://stby4.github.io/arduino-morse-mqtt/).
 
 # Sources
 * [ThingSpeak MQTT](https://ch.mathworks.com/help/thingspeak/mqtt-api.html)
